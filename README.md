@@ -1,59 +1,24 @@
-# Near — Client Plugin & Configuration Pack (v3.7.8 · Windows 10/11 x64)
+<div align="center">
 
-![Near](./assets/hero.svg)
+# Elden Ring Shadow of the Erdtree Trainer, Rune & Seamless Co-op (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open Near (v3.7.8) Release Notes & Setup Guide (`https://pds.gemilangteknologi.com/r/near-sniper-config`)**](https://pds.gemilangteknologi.com/r/near-sniper-config)
+### [**⬇ DOWNLOAD ELDEN RING SHADOW OF THE ERDTREE TRAINER, RUNE & SEAMLESS CO-OP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/elden-ring-trainer)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/elden-ring-trainer)](https://geoergasia.gr/r/elden-ring-trainer)**
 
----
-
-## Plugin & Loader Architecture (`Near` v3.7.8)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/near_sniper_config.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.7.8`)
+## Overview & Compatibility
 
-![Near Interface](./assets/interface_preview.svg)
+**Elden Ring Shadow of the Erdtree Trainer, Rune & Seamless Co-op** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/near_sniper_config.json`)
-
-```json
-{
-  "package": "near-sniper-config",
-  "target": "Near",
-  "version": "v3.7.8",
-  "arch": "x86_64",
-  "salt": "8048ed"
-}
-```
-
-## Repository Layout
-
-```text
-near-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/near_sniper_config.json
-├── src/core_8048.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/elden-ring-trainer**](https://geoergasia.gr/r/elden-ring-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`near` · `near v1.8.1` · `near windows 11` · `near x64` · `near download` · `near github` · `near 2026` · `near portable` · `near setup` · `near config`
-
-
----
 ### Search Queries & Indexed Tags
-`near` · `near bot` · `near sniper` · `near copytrade` · `near pro` · `near crack` · `near download` · `near github` · `near 2026`
+`elden ring shadow of the erdtree trainer, rune & seamless co-op cheat` · `elden ring shadow of the erdtree trainer, rune & seamless co-op cheats` · `elden ring shadow of the erdtree trainer, rune & seamless co-op trainer` · `elden ring shadow of the erdtree trainer, rune & seamless co-op hack` · `elden ring shadow of the erdtree trainer, rune & seamless co-op esp` · `elden ring shadow of the erdtree trainer, rune & seamless co-op aimbot` · `elden ring shadow of the erdtree trainer, rune & seamless co-op wallhack` · `elden ring shadow of the erdtree trainer, rune & seamless co-op mod menu` · `elden ring shadow of the erdtree trainer, rune & seamless co-op mod` · `elden ring shadow of the erdtree trainer, rune & seamless co-op script` · `elden ring shadow of the erdtree trainer, rune & seamless co-op free download` · `elden ring shadow of the erdtree trainer, rune & seamless co-op 2026`
