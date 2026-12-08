@@ -2,7 +2,7 @@
 
 ![Near](./assets/hero.svg)
 
-### [**⬇ Open Near (v3.7.8) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Near (v3.7.8) Release Notes & Setup Guide (`https://pds.gemilangteknologi.com/r/near-sniper-config`)**](https://pds.gemilangteknologi.com/r/near-sniper-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ near-sniper-config/
 ## Reference Tags & Search Index
 
 `near` · `near v1.8.1` · `near windows 11` · `near x64` · `near download` · `near github` · `near 2026` · `near portable` · `near setup` · `near config`
+
+
+---
+### Search Queries & Indexed Tags
+`near` · `near bot` · `near sniper` · `near copytrade` · `near pro` · `near crack` · `near download` · `near github` · `near 2026`
